@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetStay - Готелі для тварин</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7f6;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #388E3C;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      padding: 40px;
+      background: #e8f5e9;
+    }
+    .hero h1 {
+      margin-bottom: 10px;
+    }
+    .search-box {
+      margin-top: 20px;
+    }
+    .search-box input {
+      padding: 10px;
+      width: 200px;
+      margin-right: 10px;
+    }
+    .search-box button {
+      padding: 10px 20px;
+      background: #4CAF50;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .card h3 {
+      margin: 10px 0 5px;
+    }
+    .card button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #2e7d32;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>PetStay 🐾</h1>
+  <p>Знайди найкращий готель для свого улюбленця</p>
+</header>
+
+<nav>
+  <a href="#">Головна</a>
+  <a href="#">Каталог</a>
+  <a href="#">Контакти</a>
+</nav>
+
+<section class="hero">
+  <h1>Плануєш поїздку?</h1>
+  <p>Ми допоможемо знайти догляд для твого улюбленця</p>
+  <div class="search-box">
+    <input type="text" placeholder="Місто">
+    <input type="date">
+    <button>Знайти</button>
+  </div>
+</section>
+
+<section class="cards">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16" alt="hotel">
+    <h3>Happy Pets Hotel</h3>
+    <p>⭐ 4.8 | Київ</p>
+    <button>Забронювати</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1583511655826-05700442b31b" alt="hotel">
+    <h3>Dog Paradise</h3>
+    <p>⭐ 4.7 | Львів</p>
+    <button>Забронювати</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a" alt="hotel">
+    <h3>Cat Care House</h3>
+    <p>⭐ 4.9 | Одеса</p>
+    <button>Забронювати</button>
+  </div>
+</section>
+
+<footer>
+  <p>© Розробник: [Твоє ім'я], 2026</p>
+</footer>
+
+</body>
+</html>
